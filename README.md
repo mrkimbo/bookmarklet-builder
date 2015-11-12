@@ -4,8 +4,8 @@ Bare bones project to compile clean javascript source into bookmarklet-executabl
 
 ### Install Dependencies ###
 
-```npm install```
+```$ npm install```
 
 ### Compilation ###
 
-```gulp```
+```$ gulp```
