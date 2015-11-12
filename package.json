@@ -1,0 +1,20 @@
+{
+  "name": "release-artefact-scraper",
+  "version": "1.0.0",
+  "description": "Bookmarklet for extracting JAR/TAR artefact links from a Hudson build output page",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Kim Holland <tripleaxis@gmail.com>",
+  "license": "ISC",
+  "devDependencies": {
+    "del": "^1.2.0",
+    "gulp": "^3.9.0",
+    "gulp-insert": "^0.4.0",
+    "gulp-load-plugins": "^1.0.0-rc.1",
+    "gulp-rename": "^1.2.2",
+    "gulp-uglify": "1.1.0",
+    "through2": "^2.0.0"
+  }
+}
